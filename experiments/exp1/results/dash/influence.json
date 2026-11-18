@@ -1,0 +1,226 @@
+{
+ "rows": [
+  {
+   "t": 0.5,
+   "perturbed": "self",
+   "n": 128,
+   "follow": -1.52594,
+   "follow_se": 0.03275,
+   "jacobian_norm_med": 2.917,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.5,
+   "perturbed": "slot_copy",
+   "n": 863,
+   "follow": 0.00329,
+   "follow_se": 0.00099,
+   "jacobian_norm_med": 0.0336,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.5,
+   "perturbed": "slot_near",
+   "n": 1280,
+   "follow": 0.00316,
+   "follow_se": 0.00087,
+   "jacobian_norm_med": 0.0304,
+   "distance_med": 0.02
+  },
+  {
+   "t": 0.5,
+   "perturbed": "slot_far",
+   "n": 1280,
+   "follow": -0.00112,
+   "follow_se": 0.0004,
+   "jacobian_norm_med": 0.0207,
+   "distance_med": 0.9307
+  },
+  {
+   "t": 0.5,
+   "perturbed": "face_adjacent",
+   "n": 863,
+   "follow": 0.0095,
+   "follow_se": 0.00208,
+   "jacobian_norm_med": 0.0818,
+   "distance_med": 0.0944
+  },
+  {
+   "t": 0.5,
+   "perturbed": "face_near",
+   "n": 1280,
+   "follow": 0.00171,
+   "follow_se": 0.00134,
+   "jacobian_norm_med": 0.0673,
+   "distance_med": 0.0802
+  },
+  {
+   "t": 0.5,
+   "perturbed": "face_far",
+   "n": 1280,
+   "follow": -0.00322,
+   "follow_se": 0.00101,
+   "jacobian_norm_med": 0.0516,
+   "distance_med": 0.7645
+  },
+  {
+   "t": 0.5,
+   "perturbed": "context",
+   "n": 128,
+   "follow": -0.29832,
+   "follow_se": 0.04875,
+   "jacobian_norm_med": 1.7913,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.8,
+   "perturbed": "self",
+   "n": 128,
+   "follow": -3.64107,
+   "follow_se": 0.08176,
+   "jacobian_norm_med": 6.9016,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.8,
+   "perturbed": "slot_copy",
+   "n": 863,
+   "follow": 0.00599,
+   "follow_se": 0.00181,
+   "jacobian_norm_med": 0.0569,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.8,
+   "perturbed": "slot_near",
+   "n": 1280,
+   "follow": 0.00484,
+   "follow_se": 0.00152,
+   "jacobian_norm_med": 0.0507,
+   "distance_med": 0.02
+  },
+  {
+   "t": 0.8,
+   "perturbed": "slot_far",
+   "n": 1280,
+   "follow": -0.00246,
+   "follow_se": 0.00073,
+   "jacobian_norm_med": 0.0309,
+   "distance_med": 0.9307
+  },
+  {
+   "t": 0.8,
+   "perturbed": "face_adjacent",
+   "n": 863,
+   "follow": 0.01325,
+   "follow_se": 0.00437,
+   "jacobian_norm_med": 0.1439,
+   "distance_med": 0.0944
+  },
+  {
+   "t": 0.8,
+   "perturbed": "face_near",
+   "n": 1280,
+   "follow": 0.00454,
+   "follow_se": 0.003,
+   "jacobian_norm_med": 0.1177,
+   "distance_med": 0.0802
+  },
+  {
+   "t": 0.8,
+   "perturbed": "face_far",
+   "n": 1280,
+   "follow": -0.00377,
+   "follow_se": 0.00155,
+   "jacobian_norm_med": 0.0827,
+   "distance_med": 0.7645
+  },
+  {
+   "t": 0.8,
+   "perturbed": "context",
+   "n": 128,
+   "follow": -0.43237,
+   "follow_se": 0.10691,
+   "jacobian_norm_med": 3.3461,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.95,
+   "perturbed": "self",
+   "n": 128,
+   "follow": -8.37834,
+   "follow_se": 0.28397,
+   "jacobian_norm_med": 15.014,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.95,
+   "perturbed": "slot_copy",
+   "n": 863,
+   "follow": 0.01177,
+   "follow_se": 0.00581,
+   "jacobian_norm_med": 0.1567,
+   "distance_med": 0.0
+  },
+  {
+   "t": 0.95,
+   "perturbed": "slot_near",
+   "n": 1280,
+   "follow": 0.01591,
+   "follow_se": 0.00266,
+   "jacobian_norm_med": 0.134,
+   "distance_med": 0.02
+  },
+  {
+   "t": 0.95,
+   "perturbed": "slot_far",
+   "n": 1280,
+   "follow": -0.00274,
+   "follow_se": 0.00117,
+   "jacobian_norm_med": 0.0674,
+   "distance_med": 0.9307
+  },
+  {
+   "t": 0.95,
+   "perturbed": "face_adjacent",
+   "n": 863,
+   "follow": 0.04228,
+   "follow_se": 0.01221,
+   "jacobian_norm_med": 0.4082,
+   "distance_med": 0.0944
+  },
+  {
+   "t": 0.95,
+   "perturbed": "face_near",
+   "n": 1280,
+   "follow": 0.03957,
+   "follow_se": 0.00543,
+   "jacobian_norm_med": 0.2698,
+   "distance_med": 0.0802
+  },
+  {
+   "t": 0.95,
+   "perturbed": "face_far",
+   "n": 1280,
+   "follow": -0.01364,
+   "follow_se": 0.00397,
+   "jacobian_norm_med": 0.1779,
+   "distance_med": 0.7645
+  },
+  {
+   "t": 0.95,
+   "perturbed": "context",
+   "n": 128,
+   "follow": 0.30328,
+   "follow_se": 0.21193,
+   "jacobian_norm_med": 7.6837,
+   "distance_med": 0.0
+  }
+ ],
+ "meta": [
+  {
+   "label": "Part",
+   "value": "E: finite-difference influence (trace/3) on a vertex velocity, step 0.1 tokens, 16 targets x 8 meshes"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+[WARNING] FlashAttention not available — falling back to PyTorch SDPA. Install flash-attn for faster training.
+[INFO] DO NOT USE POSITIONAL ENCODING
+56 test meshes; faces: min 60 max 798
+[E d=0.1] t=0.50 self           n= 128 follow(tr/3)=-1.5259±0.0328 |J|=2.9170 dist=0.000
+[E d=0.1] t=0.50 slot_copy      n= 863 follow(tr/3)=+0.0033±0.0010 |J|=0.0336 dist=0.000
+[E d=0.1] t=0.50 slot_near      n=1280 follow(tr/3)=+0.0032±0.0009 |J|=0.0304 dist=0.020
+[E d=0.1] t=0.50 slot_far       n=1280 follow(tr/3)=-0.0011±0.0004 |J|=0.0207 dist=0.931
+[E d=0.1] t=0.50 face_adjacent  n= 863 follow(tr/3)=+0.0095±0.0021 |J|=0.0818 dist=0.094
+[E d=0.1] t=0.50 face_near      n=1280 follow(tr/3)=+0.0017±0.0013 |J|=0.0673 dist=0.080
+[E d=0.1] t=0.50 face_far       n=1280 follow(tr/3)=-0.0032±0.0010 |J|=0.0516 dist=0.765
+[E d=0.1] t=0.50 context        n= 128 follow(tr/3)=-0.2983±0.0488 |J|=1.7913 dist=0.000
+[E d=0.1] t=0.80 self           n= 128 follow(tr/3)=-3.6411±0.0818 |J|=6.9016 dist=0.000
+[E d=0.1] t=0.80 slot_copy      n= 863 follow(tr/3)=+0.0060±0.0018 |J|=0.0569 dist=0.000
+[E d=0.1] t=0.80 slot_near      n=1280 follow(tr/3)=+0.0048±0.0015 |J|=0.0507 dist=0.020
+[E d=0.1] t=0.80 slot_far       n=1280 follow(tr/3)=-0.0025±0.0007 |J|=0.0309 dist=0.931
+[E d=0.1] t=0.80 face_adjacent  n= 863 follow(tr/3)=+0.0132±0.0044 |J|=0.1439 dist=0.094
+[E d=0.1] t=0.80 face_near      n=1280 follow(tr/3)=+0.0045±0.0030 |J|=0.1177 dist=0.080
+[E d=0.1] t=0.80 face_far       n=1280 follow(tr/3)=-0.0038±0.0016 |J|=0.0827 dist=0.765
+[E d=0.1] t=0.80 context        n= 128 follow(tr/3)=-0.4324±0.1069 |J|=3.3461 dist=0.000
+[E d=0.1] t=0.95 self           n= 128 follow(tr/3)=-8.3783±0.2840 |J|=15.0140 dist=0.000
+[E d=0.1] t=0.95 slot_copy      n= 863 follow(tr/3)=+0.0118±0.0058 |J|=0.1567 dist=0.000
+[E d=0.1] t=0.95 slot_near      n=1280 follow(tr/3)=+0.0159±0.0027 |J|=0.1340 dist=0.020
+[E d=0.1] t=0.95 slot_far       n=1280 follow(tr/3)=-0.0027±0.0012 |J|=0.0674 dist=0.931
+[E d=0.1] t=0.95 face_adjacent  n= 863 follow(tr/3)=+0.0423±0.0122 |J|=0.4082 dist=0.094
+[E d=0.1] t=0.95 face_near      n=1280 follow(tr/3)=+0.0396±0.0054 |J|=0.2698 dist=0.080
+[E d=0.1] t=0.95 face_far       n=1280 follow(tr/3)=-0.0136±0.0040 |J|=0.1779 dist=0.765
+[E d=0.1] t=0.95 context        n= 128 follow(tr/3)=+0.3033±0.2119 |J|=7.6837 dist=0.000
+done in 2293s

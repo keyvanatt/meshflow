@@ -39,9 +39,22 @@ Raw outputs are in [results/](results/): one JSON per run plus its log.
    and the pull of a vertex toward its copy is 0.00 to 0.03 against an ideal of 2 to 25 (both finite-difference steps).
 3. Vertices still end up clustered, but often with a different partner: integrating from t0 = 0.5, 89% of slots have a
    neighbour under the merge threshold, and only 23% of those nearest neighbours are the original copy.
-4. Interaction between neighbouring points exists but is faint (part E, t = 0.5 and 0.8): a whole adjacent face weighs
-   0.4 to 0.6% of the vertex's own term, about 3 to 5 times a non-adjacent face at the same distance, and a copy weighs no
-   more than any nearby distinct vertex. The largest cross-face effect is global: when the rest of the shape moves, the
-   vertex moves the opposite way (-0.30 at t = 0.5), consistent with a re-centring prior from the always-centred training shapes.
+4. Interaction between neighbouring points exists but is faint (part E): a whole adjacent face weighs 0.4 to 0.6% of
+   the vertex's own term at every t, and a copy weighs no more than any nearby distinct vertex. Adjacency matters early
+   and fades: an adjacent face pulls 5 times more than a non-adjacent face at the same distance at t = 0.5, 3 times at
+   t = 0.8, and the same at t = 0.95, where the interaction depends on distance only. Early on, the largest cross-face
+   effect is global: when the rest of the shape moves, the vertex moves the opposite way (-0.30 at t = 0.5, -0.43 at
+   t = 0.8), consistent with a re-centring prior from the always-centred training shapes; at t = 0.95 it is no longer
+   significant.
 
-Caveats: one category; one noise seed for parts B to E; Jacobians are first-order sensitivities at single points of the flow.
+| Part E, follow coefficient (trace/3) | t = 0.5 | t = 0.8 | t = 0.95 |
+|---|---|---|---|
+| The vertex itself | -1.53 | -3.64 | -8.38 |
+| One copy | +0.0033 | +0.0060 | +0.0118 |
+| One distinct nearby vertex | +0.0032 | +0.0048 | +0.0159 |
+| Whole adjacent face | +0.0095 | +0.0132 | +0.042 |
+| Whole nearby non-adjacent face | +0.0017 | +0.0045 | +0.040 |
+| Whole far face | -0.0032 | -0.0038 | -0.0136 |
+| All other faces together | -0.30 | -0.43 | +0.30 (not significant) |
+
+Caveats: one category; one noise seed for parts B to E; part E uses 8 meshes and its standard errors treat targets as independent; Jacobians are first-order sensitivities at single points of the flow.
