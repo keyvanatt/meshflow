@@ -14,10 +14,12 @@ from datasets.mesh_dataset import ObjaverseDataset, save_mesh, float_to_index_np
 from models.equidit import DiT
 
 # Optional Chamfer distance extension
-if importlib.util.find_spec("utils.chamfer3D.dist_chamfer_3D") is not None:
+try:
+    # Importing this module JIT-compiles a CUDA extension (needs nvcc + a C++
+    # compiler). If that fails (e.g. Windows without CUDA toolkit), skip Chamfer.
     chamfer_3DDist = importlib.import_module("utils.chamfer3D.dist_chamfer_3D").chamfer_3DDist
     CHAMFER_AVAILABLE = True
-else:
+except Exception:
     CHAMFER_AVAILABLE = False
     print("Warning: Chamfer distance not available")
 

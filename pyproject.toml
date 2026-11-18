@@ -1,0 +1,31 @@
+[project]
+name = "mflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.10.*"
+dependencies = [
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "numpy==1.26.4",
+    "scipy==1.15.3",
+    "trimesh==4.10.0",
+    "einops==0.8.1",
+    "accelerate==1.12.0",
+    "pyyaml==6.0.3",
+    "tqdm==4.67.1",
+    "torchdiffeq==0.2.5",
+    "scikit-learn==1.7.2",
+    "packaging==25.0",
+]
+
+# PyTorch CUDA 12.8 wheels (required for RTX 50xx / Blackwell sm_120).
+# Only torch/torchvision come from this index; everything else from PyPI.
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
