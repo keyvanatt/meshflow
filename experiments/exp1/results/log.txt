@@ -1,0 +1,38 @@
+[WARNING] FlashAttention not available — falling back to PyTorch SDPA. Install flash-attn for faster training.
+[INFO] DO NOT USE POSITIONAL ENCODING
+56 test meshes; faces: min 60 max 798
+    identity err med 0.3492 | kappa distinct by data dist: {'[0.0,0.005)': 0.329, '[0.005,0.01)': 0.342, '[0.01,0.02)': 0.404, '[0.02,0.05)': 0.417, '[0.05,0.1)': 0.471}
+[A amp=False] t=0.10 c=0.882 gap_med=0.0559 err_med=0.1006 kappa copy/edge/same/rand=0.362/0.491/0.311/0.798
+    identity err med 0.2716 | kappa distinct by data dist: {'[0.0,0.005)': 0.219, '[0.005,0.01)': 0.187, '[0.01,0.02)': 0.234, '[0.02,0.05)': 0.3, '[0.05,0.1)': 0.405}
+[A amp=False] t=0.30 c=0.909 gap_med=0.0316 err_med=0.0634 kappa copy/edge/same/rand=0.274/0.455/0.314/0.792
+    identity err med 0.1940 | kappa distinct by data dist: {'[0.0,0.005)': 0.177, '[0.005,0.01)': 0.115, '[0.01,0.02)': 0.183, '[0.02,0.05)': 0.267, '[0.05,0.1)': 0.422}
+[A amp=False] t=0.50 c=0.910 gap_med=0.0244 err_med=0.0481 kappa copy/edge/same/rand=0.234/0.453/0.325/0.795
+    identity err med 0.1164 | kappa distinct by data dist: {'[0.0,0.005)': 0.136, '[0.005,0.01)': 0.091, '[0.01,0.02)': 0.152, '[0.02,0.05)': 0.24, '[0.05,0.1)': 0.425}
+[A amp=False] t=0.70 c=0.896 gap_med=0.0184 err_med=0.0388 kappa copy/edge/same/rand=0.196/0.437/0.327/0.761
+    identity err med 0.0776 | kappa distinct by data dist: {'[0.0,0.005)': 0.121, '[0.005,0.01)': 0.092, '[0.01,0.02)': 0.15, '[0.02,0.05)': 0.243, '[0.05,0.1)': 0.441}
+[A amp=False] t=0.80 c=0.869 gap_med=0.0153 err_med=0.0332 kappa copy/edge/same/rand=0.183/0.440/0.337/0.767
+    identity err med 0.0388 | kappa distinct by data dist: {'[0.0,0.005)': 0.132, '[0.005,0.01)': 0.109, '[0.01,0.02)': 0.175, '[0.02,0.05)': 0.275, '[0.05,0.1)': 0.476}
+[A amp=False] t=0.90 c=0.770 gap_med=0.0117 err_med=0.0237 kappa copy/edge/same/rand=0.181/0.460/0.366/0.801
+    identity err med 0.0194 | kappa distinct by data dist: {'[0.0,0.005)': 0.162, '[0.005,0.01)': 0.138, '[0.01,0.02)': 0.211, '[0.02,0.05)': 0.319, '[0.05,0.1)': 0.517}
+[A amp=False] t=0.95 c=0.622 gap_med=0.0085 err_med=0.0154 kappa copy/edge/same/rand=0.197/0.480/0.401/0.838
+    identity err med 0.0078 | kappa distinct by data dist: {'[0.0,0.005)': 0.21, '[0.005,0.01)': 0.197, '[0.01,0.02)': 0.264, '[0.02,0.05)': 0.372, '[0.05,0.1)': 0.558}
+[A amp=False] t=0.98 c=0.417 gap_med=0.0048 err_med=0.0076 kappa copy/edge/same/rand=0.223/0.499/0.442/0.872
+    identity err med 0.0039 | kappa distinct by data dist: {'[0.0,0.005)': 0.245, '[0.005,0.01)': 0.243, '[0.01,0.02)': 0.295, '[0.02,0.05)': 0.399, '[0.05,0.1)': 0.576}
+[A amp=False] t=0.99 c=0.296 gap_med=0.0028 err_med=0.0042 kappa copy/edge/same/rand=0.239/0.509/0.465/0.885
+done in 957s
+[WARNING] FlashAttention not available — falling back to PyTorch SDPA. Install flash-attn for faster training.
+[INFO] DO NOT USE POSITIONAL ENCODING
+56 test meshes; faces: min 60 max 798
+[B] t=0.50 S_geo=0.92 frac>2=0.05 |J| copy=10.799 other=11.084 self=183.499 sib=76.962 far=9.1842 ideal_ref=3.46
+[B] t=0.80 S_geo=0.97 frac>2=0.07 |J| copy=16.775 other=18.000 self=363.115 sib=134.362 far=14.8656 ideal_ref=5.41
+[B] t=0.90 S_geo=0.93 frac>2=0.04 |J| copy=25.876 other=26.581 self=683.251 sib=244.069 far=19.0693 ideal_ref=9.62
+[B] t=0.95 S_geo=0.94 frac>2=0.03 |J| copy=33.915 other=34.607 self=944.224 sib=340.101 far=22.0499 ideal_ref=18.23
+[B] t=0.98 S_geo=0.91 frac>2=0.04 |J| copy=35.500 other=41.674 self=1300.372 sib=484.077 far=26.2595 ideal_ref=44.18
+[C cfg=1.0] t0=0.50 gap med=0.0241 p90=0.0927 <merge=0.241 err med=0.0548 kappa=0.248
+[C cfg=1.0] t0=0.80 gap med=0.0163 p90=0.0493 <merge=0.296 err med=0.0356 kappa=0.212
+[C cfg=1.0] t0=0.90 gap med=0.0122 p90=0.0334 <merge=0.345 err med=0.0245 kappa=0.205
+[C cfg=1.0] t0=0.95 gap med=0.0087 p90=0.0215 <merge=0.452 err med=0.0156 kappa=0.210
+[D] GT nn med=0.00000 <1e-3=1.000
+[D] gen cfg=1.0 nn med=0.00078 <1e-3=0.621 <merge=0.968 <2e-2=0.997
+[D] gen cfg=2.0 nn med=0.00077 <1e-3=0.651 <merge=0.991 <2e-2=0.999
+done in 389s

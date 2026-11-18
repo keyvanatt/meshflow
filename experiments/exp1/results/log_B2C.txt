@@ -1,0 +1,22 @@
+[WARNING] FlashAttention not available — falling back to PyTorch SDPA. Install flash-attn for faster training.
+[INFO] DO NOT USE POSITIONAL ENCODING
+56 test meshes; faces: min 60 max 798
+[B2 d=0.05] t=0.50 S_fd=0.97 (>2: 0.05) fro copy/other/self=0.03/0.03/2.93 | tr/3 copy=0.00 other=0.00 self=-1.56 | ideal copy=2.00 self=0.00
+[B2 d=0.05] t=0.80 S_fd=0.99 (>2: 0.03) fro copy/other/self=0.06/0.06/6.98 | tr/3 copy=0.01 other=0.00 self=-3.66 | ideal copy=3.13 self=-1.88
+[B2 d=0.05] t=0.90 S_fd=0.95 (>2: 0.02) fro copy/other/self=0.10/0.10/11.36 | tr/3 copy=0.01 other=-0.01 self=-5.97 | ideal copy=5.56 self=-4.44
+[B2 d=0.05] t=0.95 S_fd=0.97 (>2: 0.02) fro copy/other/self=0.16/0.14/15.62 | tr/3 copy=0.01 other=-0.00 self=-8.28 | ideal copy=10.53 self=-9.47
+[B2 d=0.05] t=0.98 S_fd=0.99 (>2: 0.01) fro copy/other/self=0.21/0.20/19.08 | tr/3 copy=0.01 other=-0.01 self=-10.24 | ideal copy=25.51 self=-24.49
+[B2 d=0.2] t=0.50 S_fd=0.97 (>2: 0.05) fro copy/other/self=0.02/0.02/2.84 | tr/3 copy=0.00 other=0.00 self=-1.56 | ideal copy=2.00 self=0.00
+[B2 d=0.2] t=0.80 S_fd=0.99 (>2: 0.03) fro copy/other/self=0.06/0.05/6.58 | tr/3 copy=0.01 other=0.00 self=-3.64 | ideal copy=3.13 self=-1.88
+[B2 d=0.2] t=0.90 S_fd=0.96 (>2: 0.03) fro copy/other/self=0.10/0.09/10.80 | tr/3 copy=0.02 other=0.00 self=-5.96 | ideal copy=5.56 self=-4.44
+[B2 d=0.2] t=0.95 S_fd=0.99 (>2: 0.02) fro copy/other/self=0.14/0.14/14.82 | tr/3 copy=0.02 other=0.01 self=-8.27 | ideal copy=10.53 self=-9.47
+[B2 d=0.2] t=0.98 S_fd=1.02 (>2: 0.02) fro copy/other/self=0.17/0.17/17.98 | tr/3 copy=0.03 other=0.01 self=-10.20 | ideal copy=25.51 self=-24.49
+[C cfg=1.0] t0=0.50 gap med=0.0241 p90=0.0927 <merge=0.241 err med=0.0548 kappa=0.248
+    per-slot: nearest true copy med=0.0073 (<merge 0.523) | NN other-face med=0.0029 (<merge 0.889) | NN is true copy 0.225
+[C cfg=1.0] t0=0.80 gap med=0.0163 p90=0.0493 <merge=0.296 err med=0.0356 kappa=0.212
+    per-slot: nearest true copy med=0.0063 (<merge 0.590) | NN other-face med=0.0035 (<merge 0.842) | NN is true copy 0.370
+[C cfg=1.0] t0=0.90 gap med=0.0122 p90=0.0334 <merge=0.345 err med=0.0245 kappa=0.205
+    per-slot: nearest true copy med=0.0053 (<merge 0.678) | NN other-face med=0.0036 (<merge 0.853) | NN is true copy 0.476
+[C cfg=1.0] t0=0.95 gap med=0.0087 p90=0.0215 <merge=0.452 err med=0.0156 kappa=0.210
+    per-slot: nearest true copy med=0.0041 (<merge 0.822) | NN other-face med=0.0032 (<merge 0.912) | NN is true copy 0.588
+done in 1015s

@@ -1,0 +1,408 @@
+{
+ "rows": [
+  {
+   "t": 0.1,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.3617,
+   "n_pairs": null
+  },
+  {
+   "t": 0.1,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.3292,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.1,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.3417,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.1,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.4044,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.1,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.4169,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.1,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4708,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.3,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.2737,
+   "n_pairs": null
+  },
+  {
+   "t": 0.3,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.2194,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.3,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.1868,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.3,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.234,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.3,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.2995,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.3,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4047,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.5,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.2339,
+   "n_pairs": null
+  },
+  {
+   "t": 0.5,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.177,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.5,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.1149,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.5,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.1827,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.5,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.2669,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.5,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4222,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.7,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.1958,
+   "n_pairs": null
+  },
+  {
+   "t": 0.7,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.1362,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.7,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.0907,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.7,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.1521,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.7,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.2396,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.7,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4246,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.8,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.1825,
+   "n_pairs": null
+  },
+  {
+   "t": 0.8,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.1214,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.8,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.0921,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.8,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.1502,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.8,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.2429,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.8,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4406,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.9,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.1814,
+   "n_pairs": null
+  },
+  {
+   "t": 0.9,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.1321,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.9,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.1086,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.9,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.1748,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.9,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.2752,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.9,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.4764,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.95,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.1971,
+   "n_pairs": null
+  },
+  {
+   "t": 0.95,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.1616,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.95,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.1384,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.95,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.2114,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.95,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.3192,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.95,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.5169,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.98,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.2231,
+   "n_pairs": null
+  },
+  {
+   "t": 0.98,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.2099,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.98,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.1973,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.98,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.2643,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.98,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.3721,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.98,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.558,
+   "n_pairs": 8968410
+  },
+  {
+   "t": 0.99,
+   "pair_group": "copies (distance 0)",
+   "bin_order": 0,
+   "kappa": 0.2387,
+   "n_pairs": null
+  },
+  {
+   "t": 0.99,
+   "pair_group": "distinct 0.0-0.005",
+   "bin_order": 1,
+   "kappa": 0.2452,
+   "n_pairs": 1512162
+  },
+  {
+   "t": 0.99,
+   "pair_group": "distinct 0.005-0.01",
+   "bin_order": 2,
+   "kappa": 0.2428,
+   "n_pairs": 1320330
+  },
+  {
+   "t": 0.99,
+   "pair_group": "distinct 0.01-0.02",
+   "bin_order": 3,
+   "kappa": 0.295,
+   "n_pairs": 2985258
+  },
+  {
+   "t": 0.99,
+   "pair_group": "distinct 0.02-0.05",
+   "bin_order": 4,
+   "kappa": 0.3986,
+   "n_pairs": 6798717
+  },
+  {
+   "t": 0.99,
+   "pair_group": "distinct 0.05-0.1",
+   "bin_order": 5,
+   "kappa": 0.5757,
+   "n_pairs": 8968410
+  }
+ ],
+ "meta": [
+  {
+   "label": "Part",
+   "value": "A: error coherence kappa; distances are fractions of the bounding-box size"
+  },
+  {
+   "label": "Checkpoint",
+   "value": "output/120m-ot-v-bench/checkpoints/last.pt (EMA weights; velocity prediction, OT coupling)"
+  },
+  {
+   "label": "Data",
+   "value": "ShapeNet bench (02828884) test split, 56 meshes, 60-798 faces"
+  },
+  {
+   "label": "exp1_copy_diagnostics.py",
+   "value": "\"\"\"\nExp. 1 -- cross-triangle copy diagnostics on a pretrained MeshFlow checkpoint.\n\nNo training. Uses test meshes with known connectivity, so the \"copies\" of each\nmesh vertex in the triangle soup are known exactly.\n\nMetrics\n  A. One-step (single forward pass at a known x_t, OT-coupled noise as in training):\n     - contraction slope c(t) = <dv, du> / |du|^2 over copy pairs (ideal 1),\n       where du = u_a - u_b = -(x0_a - x0_b) for copies.\n     - one-step x1-estimate  x1_hat = x_t + (1-t) v.  Copy gap |x1_hat_a - x1_hat_b|\n       (ideal 0) vs per-vertex error |x1_hat - x1|.\n     - error coherence kappa = E|e_a - e_b|^2 / E(|e_a|^2 + |e_b|^2), e = x1_hat - x1.\n       kappa = 1: errors of the two slots are independent; 0: perfectly shared.\n       Computed for copy pairs and for controls (edge-adjacent distinct vertices,\n       same-face pairs, random far pairs).\n  B. Jacobian selectivity: for target slot a and an adjacent face i holding a's copy b*,\n     S = |dv_a/dx_b*|_F / mean_{b in face i, b != b*} |dv_a/dx_b|_F.\n     A slot-blind cross-face channel gives S = 1. Heuristic ideal coupling for a\n     certain copy pair: |I / (2 t (1-t))|_F.\n  C. Partial integration (\"SDEdit\") from x_t0 with the sampler's Euler grid; final\n     copy gaps with known pairs, before any denoiser / welding.\n  D. Unconditional generation; raw (pre-weld) nearest-other-face-slot distances,\n     compared with ground-truth test meshes.\n\nAll distances reported as fraction of the bbox max extent (token units / (2/std)).\n\"\"\"\nimport argparse\nimport itertools\nimport json\nimport os\nimport sys\nimport time\nfrom collections import defaultdict\n\nimport numpy as np\nimport torch\nfrom scipy.spatial import cKDTree\n\nROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\nsys.path.insert(0, ROOT)\nfrom models.equidit import DiT  # noqa: E402\nfrom utils.ot_utils import optimal_sum_numpy  # noqa: E402\n\nSTD = 0.3762\nTOK_PER_UNIT = 2.0 / STD          # token = unit-extent coord * TOK_PER_UNIT\nPAPER_MERGE = 0.015 / 1.9          # paper's merge threshold in unit-extent\nDIST_BINS = [0.0, 0.005, 0.01, 0.02, 0.05, 0.1]  # unit-extent bins for distinct-pair control\n\n\n# --------------------------------------------------------------------------- data\ndef load_test_meshes(data_path, max_faces):\n    split = np.load(os.path.join(data_path, 'split', 'test.npz'), allow_pickle=True)['npz_list'].tolist()\n    meshes = []\n    for item in split:\n        p = os.path.join(data_path, 'objaverse_occ_v5_ids', item['uid'] + '.npz')\n        if not os.path.exists(p):\n            continue\n        d = np.load(p, allow_pickle=True)\n        n = int(d['faces_num'])\n        if 20 < n < max_faces:\n            meshes.append(dict(uid=item['uid'], V=np.asarray(d['vertices'], np.float64),\n                               F=np.asarray(d['faces'], np.int64)))\n    return meshes\n\n\ndef normalize_vertices(V):\n    # same as ObjaverseDataset.__getitem__ without scale/rot augmentation\n    b = np.array([V.min(0), V.max(0)])\n    V = V - (b[0] + b[1])[None] / 2\n    V = V / (b[1] - b[0]).max()\n    return V.clip(-0.5, 0.5)\n\n\ndef make_sample(mesh, rng):\n    \"\"\"Return tokens x1 [N,3,3], OT noise x0 [N,3,3], vertex ids vid [N,3] (position-merged).\"\"\"\n    V = normalize_vertices(mesh['V'])\n    F = mesh['F']\n    # merge exactly coincident vertices -> weld-relevant identity\n    _, pos_id = np.unique(np.round(V, 7), axis=0, return_inverse=True)\n    vid = pos_id.reshape(-1)[F]\n    N = F.shape[0]\n    perm = rng.permutation(N)\n    rot = np.array([[0, 1, 2], [1, 2, 0], [2, 0, 1]])[rng.integers(0, 3, N)]\n    vid = vid[perm][np.arange(N)[:, None], rot]\n    soup = V[F][perm][np.arange(N)[:, None], rot]\n    x1 = soup / STD * 2.0\n    noise = rng.standard_normal(x1.shape)\n    x0 = optimal_sum_numpy(x1, noise, optimal=True)\n    return x1.astype(np.float32), x0.astype(np.float32), vid\n\n\ndef build_pairs(vid, rng, max_pairs=20000):\n    N = vid.shape[0]\n    flat = vid.reshape(-1)\n    face = np.repeat(np.arange(N), 3)\n    groups = defaultdict(list)\n    for s, v in enumerate(flat):\n        groups[v].append(s)\n    copy = [(a, b) for slots in groups.values() for a, b in itertools.combinations(slots, 2) if face[a] != face[b]]\n    edges = set()\n    for f in vid:\n        for i, j in ((0, 1), (1, 2), (0, 2)):\n            if f[i] != f[j]:\n                edges.add((min(f[i], f[j]), max(f[i], f[j])))\n    edge = []\n    for (u, w) in edges:\n        for a in groups[u]:\n            for b in groups[w]:\n                if face[a] != face[b]:\n                    edge.append((a, b))\n    same = [(3 * k + i, 3 * k + j) for k in range(N) for i, j in ((0, 1), (1, 2), (0, 2)) if vid[k, i] != vid[k, j]]\n    m = 3 * N\n    ra, rb = rng.integers(0, m, 4 * max_pairs), rng.integers(0, m, 4 * max_pairs)\n    keep = (face[ra] != face[rb]) & (flat[ra] != flat[rb])\n    rand = list(zip(ra[keep][:max_pairs], rb[keep][:max_pairs]))\n\n    def sub(p):\n        p = np.asarray(p, np.int64).reshape(-1, 2)\n        if len(p) > max_pairs:\n            p = p[rng.choice(len(p), max_pairs, replace=False)]\n        return p\n    return dict(copy=sub(copy), edge=sub(edge), same=sub(same), rand=sub(rand)), groups, face\n\n\n# --------------------------------------------------------------------------- model\ndef build_model(ckpt_path, device):\n    ck = torch.load(ckpt_path, map_location='cpu', weights_only=False)\n    m = ck['config']['model']\n    model = DiT(hidden_dim=m['hidden_dim'], num_heads=m['num_heads'], max_length=m['max_length'],\n                num_layers=m['num_layers'], gradient_checkpointing=False,\n                use_coord_encoding=m['use_coord_encoding'], version=m['version'], pe_freq=m['pe_freq'],\n                mixed_precision=m.get('mixed_precision', 'bf16'), use_dit_like_pe=m['use_dit_like_pe'],\n                face_cond=m['face_cond'], face_bin=m['face_bin'], use_rmsnorm=m.get('use_rmsnorm', False),\n                use_qknorm=m.get('use_qknorm', False))\n    model.load_state_dict(ck['ema'])\n    return model.to(device).eval(), ck['config']\n\n\ndef velocity(model, x, t, amp, cfg_scale=1.0):\n    \"\"\"x: [B,N,9] tensor; t float or [B]. Conditional on y = N (true face count).\"\"\"\n    B, N, _ = x.shape\n    tt = torch.full((B,), float(t), device=x.device) if not torch.is_tensor(t) else t\n    y = torch.full((B,), N, device=x.device, dtype=torch.long)\n    mask = torch.ones(B, N, dtype=torch.bool, device=x.device)\n    with torch.autocast('cuda', dtype=torch.bfloat16, enabled=amp):\n        if cfg_scale == 1.0:\n            v = model(x, tt, y, mask=mask)\n        else:\n            v = model.forward_with_cfg(torch.cat([x, x]), torch.cat([tt, tt]), y, mask=mask,\n                                       cfg_scale=cfg_scale)[:B]\n    return v.float()\n\n\n# --------------------------------------------------------------------------- metrics\ndef pair_stats(e, P):\n    \"\"\"e: [3N,3] error vectors; returns kappa and median |e_a - e_b| (unit extent).\"\"\"\n    if len(P) == 0:\n        return None\n    d = e[P[:, 0]] - e[P[:, 1]]\n    num = (d ** 2).sum()\n    den = (e[P[:, 0]] ** 2).sum() + (e[P[:, 1]] ** 2).sum()\n    return dict(kappa=float(num / den), med_diff=float(np.median(np.linalg.norm(d, axis=1)) / TOK_PER_UNIT))\n\n\ndef logit_normal_tail(tau):\n    from math import erf, log, sqrt\n    z = log(tau / (1 - tau))\n    return 0.5 * (1 - erf(z / sqrt(2)))\n\n\ndef exp_A(model, meshes, ts, seeds, amp, device):\n    rows = []\n    for t in ts:\n        acc = defaultdict(list)\n        for si, seed in enumerate(seeds):\n            rng = np.random.default_rng(seed)\n            for mesh in meshes:\n                x1, x0, vid = make_sample(mesh, rng)\n                P, _, _ = build_pairs(vid, rng)\n                xt = t * x1 + (1 - t) * x0\n                N = x1.shape[0]\n                with torch.no_grad():\n                    v = velocity(model, torch.from_numpy(xt.reshape(1, N, 9)).to(device), t, amp)[0]\n                v = v.cpu().numpy().reshape(3 * N, 3)\n                u = (x1 - x0).reshape(3 * N, 3)\n                x1h = xt.reshape(3 * N, 3) + (1 - t) * v\n                e = x1h - x1.reshape(3 * N, 3)\n                C = P['copy']\n                dv, du = v[C[:, 0]] - v[C[:, 1]], u[C[:, 0]] - u[C[:, 1]]\n                acc['dv_du'].append((dv * du).sum()); acc['du_du'].append((du ** 2).sum())\n                acc['res'].append(((dv - du) ** 2).sum())\n                acc['abs_res'].append(((v - u) ** 2).sum()); acc['abs_uu'].append((u ** 2).sum())\n                acc['copy_gap'].append(np.linalg.norm(x1h[C[:, 0]] - x1h[C[:, 1]], axis=1) / TOK_PER_UNIT)\n                acc['vert_err'].append(np.linalg.norm(e, axis=1) / TOK_PER_UNIT)\n                acc['xt_gap'].append(np.linalg.norm(xt.reshape(-1, 3)[C[:, 0]] - xt.reshape(-1, 3)[C[:, 1]], axis=1) / TOK_PER_UNIT)\n                acc['id_err'].append(np.linalg.norm((xt - x1).reshape(-1, 3), axis=1) / TOK_PER_UNIT)\n                # distance-matched control: distinct cross-face pairs binned by clean-data distance\n                pts = x1.reshape(-1, 3)\n                face = np.repeat(np.arange(N), 3)\n                flat = vid.reshape(-1)\n                near = np.array(sorted(cKDTree(pts).query_pairs(DIST_BINS[-1] * TOK_PER_UNIT)), np.int64).reshape(-1, 2)\n                near = near[(face[near[:, 0]] != face[near[:, 1]]) & (flat[near[:, 0]] != flat[near[:, 1]])]\n                dd = np.linalg.norm(pts[near[:, 0]] - pts[near[:, 1]], axis=1) / TOK_PER_UNIT\n                for bi in range(len(DIST_BINS) - 1):\n                    Pk = near[(dd >= DIST_BINS[bi]) & (dd < DIST_BINS[bi + 1])]\n                    if len(Pk):\n                        d = e[Pk[:, 0]] - e[Pk[:, 1]]\n                        acc[f'bin{bi}_num'].append((d ** 2).sum()); acc[f'bin{bi}_n'].append(len(Pk))\n                        acc[f'bin{bi}_den'].append((e[Pk[:, 0]] ** 2).sum() + (e[Pk[:, 1]] ** 2).sum())\n                for k in ('copy', 'edge', 'same', 'rand'):\n                    Pk = P[k]\n                    if len(Pk):\n                        d = e[Pk[:, 0]] - e[Pk[:, 1]]\n                        acc[f'{k}_num'].append((d ** 2).sum())\n                        acc[f'{k}_den'].append((e[Pk[:, 0]] ** 2).sum() + (e[Pk[:, 1]] ** 2).sum())\n        cg, ve, xg = map(np.concatenate, (acc['copy_gap'], acc['vert_err'], acc['xt_gap']))\n        ide = np.concatenate(acc['id_err'])\n        kbins = {f'[{DIST_BINS[b]},{DIST_BINS[b + 1]})': (float(sum(acc[f'bin{b}_num']) / sum(acc[f'bin{b}_den'])),\n                                                         int(sum(acc[f'bin{b}_n'])))\n                 for b in range(len(DIST_BINS) - 1) if acc[f'bin{b}_n']}\n        row = dict(t=t, train_mass_above_t=logit_normal_tail(t),\n                   slope_c=float(sum(acc['dv_du']) / sum(acc['du_du'])),\n                   rel_err_copy_dv=float(np.sqrt(sum(acc['res']) / sum(acc['du_du']))),\n                   rel_err_abs_v=float(np.sqrt(sum(acc['abs_res']) / sum(acc['abs_uu']))),\n                   xt_copy_gap_med=float(np.median(xg)),\n                   x1hat_copy_gap_med=float(np.median(cg)), x1hat_copy_gap_p90=float(np.percentile(cg, 90)),\n                   x1hat_vert_err_med=float(np.median(ve)),\n                   frac_copy_gap_lt_paper_merge=float((cg < PAPER_MERGE).mean()),\n                   identity_vert_err_med=float(np.median(ide)),\n                   rel_err_copy_dv_over_abs=float(np.sqrt(sum(acc['res']) / sum(acc['du_du'])) /\n                                                  np.sqrt(sum(acc['abs_res']) / sum(acc['abs_uu']))),\n                   kappa_distinct_by_dist=kbins)\n        for k in ('copy', 'edge', 'same', 'rand'):\n            row[f'kappa_{k}'] = float(sum(acc[f'{k}_num']) / sum(acc[f'{k}_den']))\n        rows.append(row)\n        print('    identity err med %.4f | kappa distinct by data dist: %s' % (\n            row['identity_vert_err_med'], {k: round(v[0], 3) for k, v in kbins.items()}), flush=True)\n        print(f\"[A amp={amp}] t={t:.2f} c={row['slope_c']:.3f} gap_med={row['x1hat_copy_gap_med']:.4f} \"\n              f\"err_med={row['x1hat_vert_err_med']:.4f} kappa copy/edge/same/rand=\"\n              f\"{row['kappa_copy']:.3f}/{row['kappa_edge']:.3f}/{row['kappa_same']:.3f}/{row['kappa_rand']:.3f}\",\n              flush=True)\n    return rows\n\n\ndef exp_B(model, meshes, ts, targets_per_mesh, token_budget, device, seed=0):\n    rows = []\n    for t in ts:\n        S_all, Jcopy, Jsib, Jself, Jfar, Jother = [], [], [], [], [], []\n        rng = np.random.default_rng(seed)\n        for mesh in meshes:\n            x1, x0, vid = make_sample(mesh, rng)\n            N = x1.shape[0]\n            _, groups, face = build_pairs(vid, rng)\n            flat = vid.reshape(-1)\n            # candidate (a, b*) : copy in another face whose other two slots are not copies of a\n            cands = []\n            for slots in groups.values():\n                for a in slots:\n                    for b in slots:\n                        if face[a] != face[b]:\n                            fi = face[b]\n                            others = [s for s in range(3 * fi, 3 * fi + 3) if s != b]\n                            if all(flat[s] != flat[a] for s in others):\n                                cands.append((a, b, others))\n            if not cands:\n                continue\n            sel = rng.choice(len(cands), min(targets_per_mesh, len(cands)), replace=False)\n            cands = [cands[i] for i in sel]\n            # faces adjacent (sharing any vertex) to each target face -> \"far\" = not adjacent\n            vfaces = defaultdict(set)\n            for s, v in enumerate(flat):\n                vfaces[v].add(face[s])\n            xt = torch.from_numpy((t * x1 + (1 - t) * x0).reshape(1, N, 9)).to(device)\n            per_batch = max(1, token_budget // (3 * N) // 3)  # targets per batch (3 rows each)\n            for bstart in range(0, len(cands), per_batch):\n                chunk = cands[bstart:bstart + per_batch]\n                B = 3 * len(chunk)\n                xb = xt.repeat(B, 1, 1).requires_grad_(True)\n                v = velocity(model, xb, t, amp=False).reshape(B, 3 * N, 3)\n                sel_out = torch.zeros_like(v)\n                for r, (a, _, _) in enumerate(chunk):\n                    for c in range(3):\n                        sel_out[3 * r + c, a, c] = 1.0\n                g, = torch.autograd.grad((v * sel_out).sum(), xb)\n                g = g.detach().reshape(len(chunk), 3, 3 * N, 3).cpu().numpy()  # [T, out c, slot, in c]\n                for r, (a, b, others) in enumerate(chunk):\n                    J = g[r]\n                    nrm = np.linalg.norm(J, axis=(0, 2))  # per input slot Frobenius\n                    S_all.append(nrm[b] / np.mean(nrm[others]))\n                    Jcopy.append(nrm[b]); Jother.append(np.mean(nrm[others])); Jself.append(nrm[a])\n                    fa = face[a]\n                    Jsib.append(np.mean([nrm[s] for s in range(3 * fa, 3 * fa + 3) if s != a]))\n                    adj = set().union(*[vfaces[flat[s]] for s in range(3 * fa, 3 * fa + 3)])\n                    far = np.array([f not in adj for f in face])\n                    Jfar.append(nrm[far].mean() if far.any() else np.nan)\n                del xb, v, g\n                torch.cuda.empty_cache()\n        S = np.array(S_all)\n        row = dict(t=t, n_targets=len(S), S_geomean=float(np.exp(np.mean(np.log(S)))),\n                   S_median=float(np.median(S)), frac_S_gt_2=float((S > 2).mean()),\n                   J_copy_med=float(np.median(Jcopy)), J_other_in_copy_face_med=float(np.median(Jother)),\n                   J_self_med=float(np.median(Jself)), J_sibling_med=float(np.median(Jsib)),\n                   J_far_med=float(np.nanmedian(Jfar)),\n                   J_ideal_copy_ref=float(np.sqrt(3) / (2 * t * (1 - t))))\n        rows.append(row)\n        print(f\"[B] t={t:.2f} S_geo={row['S_geomean']:.2f} frac>2={row['frac_S_gt_2']:.2f} \"\n              f\"|J| copy={row['J_copy_med']:.3f} other={row['J_other_in_copy_face_med']:.3f} \"\n              f\"self={row['J_self_med']:.3f} sib={row['J_sibling_med']:.3f} far={row['J_far_med']:.4f} \"\n              f\"ideal_ref={row['J_ideal_copy_ref']:.2f}\", flush=True)\n    return rows\n\n\ndef euler_grid(num_steps=50):\n    return np.linspace(0.0, 1.0, num_steps)  # same as torchdiffeq grid in FlowMatching.sample\n\n\ndef integrate(model, x, t_from, amp, cfg_scale, grid):\n    g = grid[grid >= t_from - 1e-9]\n    if g[0] > t_from + 1e-9:\n        g = np.concatenate([[t_from], g])\n    for t0, t1 in zip(g[:-1], g[1:]):\n        with torch.no_grad():\n            v = velocity(model, x, float(t0), amp, cfg_scale)\n        x = x + (t1 - t0) * v\n    return x\n\n\ndef exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0):\n    rows, grid = [], euler_grid(50)\n    for t0 in t0s:\n        gaps, errs, kap_num, kap_den = [], [], 0.0, 0.0\n        nn_d, nn_is_copy, near_copy = [], [], []\n        for seed in seeds:\n            rng = np.random.default_rng(1000 + seed)\n            for mesh in meshes:\n                x1, x0, vid = make_sample(mesh, rng)\n                P, _, _ = build_pairs(vid, rng)\n                N = x1.shape[0]\n                xt = torch.from_numpy((t0 * x1 + (1 - t0) * x0).reshape(1, N, 9)).to(device)\n                out = integrate(model, xt, t0, amp, cfg_scale, grid)[0].cpu().numpy().reshape(3 * N, 3)\n                C = P['copy']\n                gaps.append(np.linalg.norm(out[C[:, 0]] - out[C[:, 1]], axis=1) / TOK_PER_UNIT)\n                e = out - x1.reshape(3 * N, 3)\n                errs.append(np.linalg.norm(e, axis=1) / TOK_PER_UNIT)\n                d = e[C[:, 0]] - e[C[:, 1]]\n                kap_num += (d ** 2).sum(); kap_den += (e[C[:, 0]] ** 2).sum() + (e[C[:, 1]] ** 2).sum()\n                # per slot: nearest true copy vs nearest other-face slot, and whether NN is a true copy\n                face = np.repeat(np.arange(N), 3)\n                flat = vid.reshape(-1)\n                tree = cKDTree(out)\n                dk, ik = tree.query(out, k=16)\n                for s in range(3 * N):\n                    other = face[ik[s]] != face[s]\n                    if other.any():\n                        j = np.argmax(other)\n                        nn_d.append(dk[s, j] / TOK_PER_UNIT); nn_is_copy.append(flat[ik[s, j]] == flat[s])\n                    cps = np.where((flat == flat[s]) & (face != face[s]))[0]\n                    if len(cps):\n                        near_copy.append(np.min(np.linalg.norm(out[cps] - out[s], axis=1)) / TOK_PER_UNIT)\n        g, er = np.concatenate(gaps), np.concatenate(errs)\n        nn_d, nn_is_copy, near_copy_a = np.array(nn_d), np.array(nn_is_copy), np.array(near_copy)\n        row = dict(t0=t0, cfg=cfg_scale, gap_med=float(np.median(g)), gap_p90=float(np.percentile(g, 90)),\n                   slot_nearest_true_copy_med=float(np.median(near_copy_a)),\n                   slot_frac_nearest_true_copy_lt_merge=float((near_copy_a < PAPER_MERGE).mean()),\n                   slot_nn_other_face_med=float(np.median(nn_d)),\n                   slot_frac_nn_lt_merge=float((nn_d < PAPER_MERGE).mean()),\n                   slot_frac_nn_is_true_copy=float(nn_is_copy.mean()),\n                   slot_frac_nn_lt_merge_and_true_copy=float(((nn_d < PAPER_MERGE) & nn_is_copy).mean()),\n                   frac_gap_lt_1em3=float((g < 1e-3).mean()), frac_gap_lt_paper_merge=float((g < PAPER_MERGE).mean()),\n                   frac_gap_lt_2em2=float((g < 2e-2).mean()), vert_err_med=float(np.median(er)),\n                   kappa_copy=float(kap_num / kap_den))\n        rows.append(row)\n        print(f\"[C cfg={cfg_scale}] t0={t0:.2f} gap med={row['gap_med']:.4f} p90={row['gap_p90']:.4f} \"\n              f\"<merge={row['frac_gap_lt_paper_merge']:.3f} err med={row['vert_err_med']:.4f} \"\n              f\"kappa={row['kappa_copy']:.3f}\", flush=True)\n        print(f\"    per-slot: nearest true copy med={row['slot_nearest_true_copy_med']:.4f} \"\n              f\"(<merge {row['slot_frac_nearest_true_copy_lt_merge']:.3f}) | NN other-face med=\"\n              f\"{row['slot_nn_other_face_med']:.4f} (<merge {row['slot_frac_nn_lt_merge']:.3f}) | \"\n              f\"NN is true copy {row['slot_frac_nn_is_true_copy']:.3f}\", flush=True)\n    return rows\n\n\ndef exp_B2(model, meshes, ts, targets_per_mesh, delta, token_budget, device, seed=0):\n    \"\"\"Finite-difference, signed version of B at the scale of real copy gaps.\n    J[s] = d v_a / d x_s (3x3) by central differences with step `delta` (token units)\n    for s in {b* (copy of a in adjacent face i), the two other slots of face i, a itself}.\"\"\"\n    rows = []\n    for t in ts:\n        recs = []\n        rng = np.random.default_rng(seed)\n        for mesh in meshes:\n            x1, x0, vid = make_sample(mesh, rng)\n            N = x1.shape[0]\n            _, groups, face = build_pairs(vid, rng)\n            flat = vid.reshape(-1)\n            cands = []\n            for slots in groups.values():\n                for a in slots:\n                    for b in slots:\n                        if face[a] != face[b]:\n                            fi = face[b]\n                            others = [s for s in range(3 * fi, 3 * fi + 3) if s != b]\n                            if all(flat[s] != flat[a] for s in others):\n                                cands.append((a, b, others))\n            if not cands:\n                continue\n            sel = rng.choice(len(cands), min(targets_per_mesh, len(cands)), replace=False)\n            cands = [cands[i] for i in sel]\n            base = torch.from_numpy((t * x1 + (1 - t) * x0).reshape(3 * N, 3)).to(device)\n            per_batch = max(1, token_budget // (3 * N) // 24)\n            for bstart in range(0, len(cands), per_batch):\n                chunk = cands[bstart:bstart + per_batch]\n                xs = []\n                for (a, b, others) in chunk:\n                    for s in [b, others[0], others[1], a]:\n                        for c in range(3):\n                            for sg in (1.0, -1.0):\n                                x = base.clone(); x[s, c] += sg * delta; xs.append(x)\n                xb = torch.stack(xs).reshape(len(xs), N, 9)\n                with torch.no_grad():\n                    v = velocity(model, xb, t, amp=False).reshape(len(chunk), 4, 3, 2, 3 * N, 3)\n                for r, (a, b, others) in enumerate(chunk):\n                    va = v[r, :, :, :, a, :].cpu().numpy()          # [slot, in c, sign, out c]\n                    J = ((va[:, :, 0] - va[:, :, 1]) / (2 * delta)).transpose(0, 2, 1)  # [slot, out, in]\n                    recs.append(dict(fro=np.linalg.norm(J, axis=(1, 2)), tr=np.trace(J, axis1=1, axis2=2) / 3))\n        fro = np.array([r['fro'] for r in recs]); tr = np.array([r['tr'] for r in recs])\n        S = fro[:, 0] / fro[:, 1:3].mean(1)\n        row = dict(t=t, delta_tokens=delta, n_targets=len(recs),\n                   S_fd_geomean=float(np.exp(np.mean(np.log(S)))), frac_S_fd_gt_2=float((S > 2).mean()),\n                   fro_copy_med=float(np.median(fro[:, 0])), fro_other_med=float(np.median(fro[:, 1:3])),\n                   fro_self_med=float(np.median(fro[:, 3])),\n                   trace_copy_mean=float(tr[:, 0].mean()), trace_copy_med=float(np.median(tr[:, 0])),\n                   trace_other_mean=float(tr[:, 1:3].mean()), trace_self_mean=float(tr[:, 3].mean()),\n                   ideal_trace_copy=float(1 / (2 * t * (1 - t))),\n                   ideal_trace_self=float((1 / (2 * t) - 1) / (1 - t)))\n        rows.append(row)\n        print(f\"[B2 d={delta}] t={t:.2f} S_fd={row['S_fd_geomean']:.2f} (>2: {row['frac_S_fd_gt_2']:.2f}) \"\n              f\"fro copy/other/self={row['fro_copy_med']:.2f}/{row['fro_other_med']:.2f}/{row['fro_self_med']:.2f} | \"\n              f\"tr/3 copy={row['trace_copy_mean']:.2f} other={row['trace_other_mean']:.2f} \"\n              f\"self={row['trace_self_mean']:.2f} | ideal copy={row['ideal_trace_copy']:.2f} \"\n              f\"self={row['ideal_trace_self']:.2f}\", flush=True)\n    return rows\n\n\ndef nn_other_face(pts, face):\n    tree = cKDTree(pts)\n    d, idx = tree.query(pts, k=8)\n    out = np.full(len(pts), np.inf)\n    for j in range(1, 8):\n        ok = (face[idx[:, j]] != face) & np.isinf(out)\n        out[ok] = d[ok, j]\n    return out\n\n\ndef exp_D(model, meshes, n_samples, amp, device, cfg_scales, seed=0):\n    rows, grid = [], euler_grid(50)\n    gt = []\n    for mesh in meshes:\n        x1, _, _ = make_sample(mesh, np.random.default_rng(seed))\n        N = x1.shape[0]\n        gt.append(nn_other_face(x1.reshape(-1, 3), np.repeat(np.arange(N), 3)) / TOK_PER_UNIT)\n    gt = np.concatenate(gt)\n    rows.append(dict(source='ground_truth', nn_med=float(np.median(gt)), nn_p90=float(np.percentile(gt, 90)),\n                     frac_lt_1em3=float((gt < 1e-3).mean()), frac_lt_paper_merge=float((gt < PAPER_MERGE).mean()),\n                     frac_lt_2em2=float((gt < 2e-2).mean())))\n    print(f\"[D] GT nn med={rows[-1]['nn_med']:.5f} <1e-3={rows[-1]['frac_lt_1em3']:.3f}\", flush=True)\n    rng = np.random.default_rng(seed)\n    for cfg in cfg_scales:\n        nn_all = []\n        torch.manual_seed(seed)\n        for i in range(n_samples):\n            N = meshes[i % len(meshes)]['F'].shape[0]\n            z = torch.randn(1, N, 9, device=device)\n            out = integrate(model, z, 0.0, amp, cfg, grid)[0].cpu().numpy().reshape(3 * N, 3)\n            nn_all.append(nn_other_face(out, np.repeat(np.arange(N), 3)) / TOK_PER_UNIT)\n        nn = np.concatenate(nn_all)\n        rows.append(dict(source=f'generated_cfg{cfg}', nn_med=float(np.median(nn)), nn_p90=float(np.percentile(nn, 90)),\n                         frac_lt_1em3=float((nn < 1e-3).mean()), frac_lt_paper_merge=float((nn < PAPER_MERGE).mean()),\n                         frac_lt_2em2=float((nn < 2e-2).mean())))\n        print(f\"[D] gen cfg={cfg} nn med={rows[-1]['nn_med']:.5f} <1e-3={rows[-1]['frac_lt_1em3']:.3f} \"\n              f\"<merge={rows[-1]['frac_lt_paper_merge']:.3f} <2e-2={rows[-1]['frac_lt_2em2']:.3f}\", flush=True)\n    return rows\n\n\ndef main():\n    ap = argparse.ArgumentParser()\n    ap.add_argument('--ckpt', default='output/120m-ot-v-bench/checkpoints/last.pt')\n    ap.add_argument('--data', default='downloaded_data/shapenet-02828884')\n    ap.add_argument('--out', default='output/exp1')\n    ap.add_argument('--parts', default='A,B,C,D')\n    ap.add_argument('--seeds', type=int, default=3)\n    ap.add_argument('--jac_max_faces', type=int, default=300)\n    ap.add_argument('--jac_meshes', type=int, default=8)\n    ap.add_argument('--token_budget', type=int, default=6000)\n    ap.add_argument('--gen_samples', type=int, default=16)\n    ap.add_argument('--a_bf16', action='store_true', help='also run part A under bf16 autocast')\n    args = ap.parse_args()\n    os.chdir(ROOT)\n    os.makedirs(args.out, exist_ok=True)\n    device = 'cuda'\n    torch.backends.cuda.matmul.allow_tf32 = False\n    torch.backends.cudnn.allow_tf32 = False\n    model, cfg = build_model(args.ckpt, device)\n    meshes = load_test_meshes(args.data, 800)\n    print(f'{len(meshes)} test meshes; faces: min {min(m[\"F\"].shape[0] for m in meshes)} '\n          f'max {max(m[\"F\"].shape[0] for m in meshes)}', flush=True)\n    seeds = list(range(args.seeds))\n    res = dict(ckpt=args.ckpt, n_meshes=len(meshes), train_transport=cfg['transport'])\n    parts = args.parts.split(',')\n    t0 = time.time()\n    ts = [0.1, 0.3, 0.5, 0.7, 0.8, 0.9, 0.95, 0.98, 0.99]\n    if 'A' in parts:\n        res['A_fp32'] = exp_A(model, meshes, ts, seeds, False, device)\n        if args.a_bf16:\n            res['A_bf16'] = exp_A(model, meshes, ts, seeds[:1], True, device)\n    if 'B' in parts:\n        small = sorted([m for m in meshes if m['F'].shape[0] <= args.jac_max_faces], key=lambda m: m['uid'])\n        res['B'] = exp_B(model, small[:args.jac_meshes], [0.5, 0.8, 0.9, 0.95, 0.98], 24, args.token_budget, device)\n    if 'B2' in parts:\n        small = sorted([m for m in meshes if m['F'].shape[0] <= args.jac_max_faces], key=lambda m: m['uid'])\n        res['B2'] = []\n        for delta in (0.05, 0.2):\n            res['B2'] += exp_B2(model, small[:args.jac_meshes], [0.5, 0.8, 0.9, 0.95, 0.98], 24, delta,\n                                args.token_budget * 4, device)\n    if 'C' in parts:\n        res['C'] = exp_C(model, meshes, [0.5, 0.8, 0.9, 0.95], seeds[:1], True, device)\n    if 'D' in parts:\n        res['D'] = exp_D(model, meshes, args.gen_samples, True, device, [1.0, 2.0])\n    res['elapsed_s'] = time.time() - t0\n    with open(os.path.join(args.out, f'exp1_{\"\".join(parts)}.json'), 'w') as f:\n        json.dump(res, f, indent=1)\n    print(f'done in {res[\"elapsed_s\"]:.0f}s')\n\n\nif __name__ == '__main__':\n    main()\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "exp1_export_tables.py",
+   "value": "\"\"\"Export Exp. 1 results (output/exp1/*.json, plus B2 lines from the log while that run is\nunfinished) as one JSON file per table, {rows, meta}, for the results dashboard.\"\"\"\nimport json\nimport os\nimport re\n\nROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\nOUT = os.path.join(ROOT, 'output', 'exp1')\nDST = os.path.join(OUT, 'dash')\nos.makedirs(DST, exist_ok=True)\n\n\ndef load(name):\n    p = os.path.join(OUT, name)\n    return json.load(open(p)) if os.path.exists(p) else None\n\n\nA = load('exp1_A.json')\nBCD = load('exp1_BCD.json')\nB2C = load('exp1_B2C.json')\ncode = {\n    'diag': open(os.path.join(ROOT, 'tools', 'exp1_copy_diagnostics.py'), encoding='utf-8').read(),\n    'export': open(os.path.join(ROOT, 'tools', 'exp1_export_tables.py'), encoding='utf-8').read(),\n}\nbase_meta = [\n    {'label': 'Checkpoint', 'value': 'output/120m-ot-v-bench/checkpoints/last.pt (EMA weights; velocity prediction, OT coupling)'},\n    {'label': 'Data', 'value': 'ShapeNet bench (02828884) test split, 56 meshes, 60-798 faces'},\n    {'label': 'exp1_copy_diagnostics.py', 'value': code['diag'], 'type': 'code', 'lang': 'python'},\n    {'label': 'exp1_export_tables.py', 'value': code['export'], 'type': 'code', 'lang': 'python'},\n]\n\n\ndef write(name, rows, extra_meta):\n    with open(os.path.join(DST, name + '.json'), 'w') as f:\n        json.dump({'rows': rows, 'meta': extra_meta + base_meta}, f, indent=1)\n    print(name, len(rows))\n\n\n# one-step metrics (part A, fp32, 3 noise seeds)\nwrite('onestep', [dict(\n    t=r['t'], train_share_above_t=round(r['train_mass_above_t'], 5), contraction_c=round(r['slope_c'], 4),\n    copy_gap_closed=round(1 - r['x1hat_copy_gap_med'] / r['xt_copy_gap_med'], 4),\n    model_err_med=round(r['x1hat_vert_err_med'], 5), identity_err_med=round(r['identity_vert_err_med'], 5),\n    rel_err_velocity=round(r['rel_err_abs_v'], 4), rel_err_copy_rel_velocity=round(r['rel_err_copy_dv'], 4),\n    kappa_copy=round(r['kappa_copy'], 4), kappa_edge=round(r['kappa_edge'], 4),\n    kappa_same_face=round(r['kappa_same'], 4), kappa_random=round(r['kappa_rand'], 4))\n    for r in A['A_fp32']], [{'label': 'Part', 'value': 'A: single forward pass at known x_t, 3 noise seeds, fp32, no CFG'}])\n\n# kappa: copies vs distinct pairs binned by clean-data distance\nkrows = []\nfor r in A['A_fp32']:\n    krows.append(dict(t=r['t'], pair_group='copies (distance 0)', bin_order=0, kappa=round(r['kappa_copy'], 4), n_pairs=None))\n    for i, (b, (k, n)) in enumerate(r['kappa_distinct_by_dist'].items()):\n        lo, hi = b.strip('[)').split(',')\n        krows.append(dict(t=r['t'], pair_group=f'distinct {lo}-{hi}', bin_order=i + 1, kappa=round(k, 4), n_pairs=n))\nwrite('kappa_by_distance', krows, [{'label': 'Part', 'value': 'A: error coherence kappa; distances are fractions of the bounding-box size'}])\n\n# finite-difference Jacobians (B2): JSON when finished, otherwise parse the log\nif B2C and 'B2' in B2C:\n    b2 = [dict(t=r['t'], delta=r['delta_tokens'], selectivity=round(r['S_fd_geomean'], 3),\n               coupling_to_copy=round(r['trace_copy_mean'], 4), coupling_to_other_slots=round(r['trace_other_mean'], 4),\n               self_coupling=round(r['trace_self_mean'], 4), ideal_coupling_to_copy=round(r['ideal_trace_copy'], 3),\n               ideal_self_coupling=round(r['ideal_trace_self'], 3)) for r in B2C['B2']]\nelse:\n    pat = re.compile(r\"\\[B2 d=([\\d.]+)\\] t=([\\d.]+) S_fd=([\\d.]+).*?tr/3 copy=(-?[\\d.]+) other=(-?[\\d.]+) self=(-?[\\d.]+) \\| ideal copy=(-?[\\d.]+) self=(-?[\\d.]+)\")\n    b2 = []\n    for line in open(os.path.join(OUT, 'log_B2C.txt'), encoding='utf-8', errors='ignore'):\n        m = pat.search(line)\n        if m:\n            d, t, s, c, o, sf, ic, isf = map(float, m.groups())\n            b2.append(dict(t=t, delta=d, selectivity=s, coupling_to_copy=c, coupling_to_other_slots=o,\n                           self_coupling=sf, ideal_coupling_to_copy=ic, ideal_self_coupling=isf))\nwrite('jacobian_fd', b2, [{'label': 'Part', 'value': 'B2: central finite differences, step delta in token units (0.05 = 0.0094 of the bbox), mean trace/3 over 24 targets x 8 meshes'}])\n\nwrite('jacobian_autograd', [dict(\n    t=r['t'], selectivity=round(r['S_geomean'], 3), share_selectivity_over_2=round(r['frac_S_gt_2'], 3),\n    norm_copy=round(r['J_copy_med'], 3), norm_other_slots=round(r['J_other_in_copy_face_med'], 3),\n    norm_self=round(r['J_self_med'], 2), norm_sibling=round(r['J_sibling_med'], 2), norm_far=round(r['J_far_med'], 3))\n    for r in BCD['B']], [{'label': 'Part', 'value': 'B: autograd Jacobian Frobenius norms (medians), 24 targets x 8 meshes'}])\n\ncrow = (B2C or {}).get('C') or BCD['C']\nwrite('integration', [dict(\n    t0=r['t0'], copy_gap_med=round(r['gap_med'], 5), copy_gap_p90=round(r['gap_p90'], 5),\n    share_pairs_under_merge=round(r['frac_gap_lt_paper_merge'], 4), vertex_err_med=round(r['vert_err_med'], 5),\n    kappa_copy=round(r['kappa_copy'], 4),\n    share_slots_true_copy_under_merge=r.get('slot_frac_nearest_true_copy_lt_merge'),\n    share_slots_any_neighbor_under_merge=r.get('slot_frac_nn_lt_merge'),\n    share_slots_nn_is_true_copy=r.get('slot_frac_nn_is_true_copy')) for r in crow],\n    [{'label': 'Part', 'value': 'C: start from known x_t0, Euler on the 50-step sampler grid, bf16, no CFG, no denoiser or welding'},\n     {'label': 'Merge threshold', 'value': '0.0079 of the bbox (the paper\\'s 0.015 in [-0.95, 0.95])'}])\n\nwrite('generation', [dict(\n    source=r['source'].replace('generated_cfg', 'generated, CFG ').replace('ground_truth', 'ground truth'),\n    nn_dist_med=round(r['nn_med'], 6), share_under_0_001=round(r['frac_lt_1em3'], 4),\n    share_under_merge=round(r['frac_lt_paper_merge'], 4), share_under_0_02=round(r['frac_lt_2em2'], 4))\n    for r in BCD['D']], [{'label': 'Part', 'value': 'D: 16 unconditional samples per setting, 50 Euler steps, bf16; distance from each vertex slot to the nearest slot of another face'}])\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}
