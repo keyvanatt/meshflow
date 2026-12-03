@@ -131,6 +131,40 @@ Tout réseau lisse sous-contracte près de t = 1, quelle que soit son architectu
   x̂₁ᵃ = x̂₁ᵇ, une cible O(1)-Lipschitz.
 - Conséquence : une comparaison d'architectures sous prédiction de vitesse peut être noyée par cet effet.
 
+**Intuition.** Chaque slot va du bruit au maillage en ligne droite à vitesse constante. Deux copies ont la même
+arrivée mais des départs différents : leur écart diminue comme (1−t), alors que leur écart de vitesse reste constant.
+Le réseau ne voit que x_t, donc il doit répondre « écart de vitesse = écart observé × 1/(1−t) ». Le facteur vaut 2 à
+t = 0,5, 10 à t = 0,9 et 100 à t = 0,99 : une fonction de plus en plus raide, qu'un réseau lisse approche mal,
+surtout dans une zone de t presque jamais tirée à l'entraînement.
+
+**Ce n'est pas un autre flow matching, c'est une autre paramétrisation.** Le chemin x_t = t·x₁ + (1−t)·x₀, le
+couplage OT et l'échantillonneur (Euler sur v) ne changent pas, et le champ de vitesse optimal est le même. Seule la
+sortie du réseau change :
+
+| | Prédiction de vitesse (MeshFlow) | Prédiction de x₁ |
+|---|---|---|
+| Le réseau sort | v | x̂₁ |
+| Vitesse utilisée | celle du réseau | v = (x̂₁ − x_t)/(1−t), calculée |
+| À apprendre près de t = 1 | une fonction en 1/(1−t) | « où est le sommet final », lisse |
+
+Les deux sont équivalents pour un réseau parfait ; ils diffèrent par la facilité d'apprentissage. Dans le repo :
+`prediction: x1` dans la config ([flow_matching.py](../flow_matching.py)), déjà implémenté, jamais utilisé.
+
+**Noms dans la littérature.** On parle de *paramétrisation* ou de *cible de prédiction* (*prediction target*) :
+*velocity prediction* / *v-prediction*, *x-prediction* / *data prediction* (prédire l'échantillon propre), et
+*ε-prediction* (prédire le bruit). Attention à la convention : en diffusion, x₀ désigne souvent les données ; en flow
+matching (convention de Lipman, celle de MeshFlow), x₀ est le bruit et x₁ les données. La même idée s'appelle donc
+« x₀-prediction » ou « x₁-prediction » selon le papier ; chercher plutôt *x-prediction* ou *data prediction*.
+
+**Deux précautions.**
+1. *Perte.* Prédire x₁ en gardant la perte sur la vitesse multiplie l'erreur sur x₁ par 1/(1−t)² : énorme poids près
+   de t = 1. L'autre option est de mettre la perte directement sur x₁. Les deux variantes sont à tester (Exp. 3).
+2. *Tirage de t.* Indépendant de la cible : même en prédisant x₁, si les t > 0,9 restent presque jamais tirés, la
+   fin de trajectoire restera peu précise. Les deux corrections se combinent.
+
+L'argument « souder des copies demande une vitesse en 1/(1−t) » est une déduction propre à ce travail (cas des copies
+dans une soupe de triangles) ; il repose sur le même mécanisme que les papiers cités en §7.
+
 ### 2.6 Verdict théorique
 
 | Affirmation | Statut |
@@ -501,3 +535,32 @@ l'architecture devient le suspect principal et l'Exp. 2 est justifiée.
 projeté (au-delà d'un t seuil, moyenner les copies prédites après chaque pas d'Euler) ; supprimer le débruiteur
 appris et reporter des métriques avant post-traitement ; passer à 2000–5000 triangles avec B local, là où le papier
 signale lui-même les limites de l'OT en O(N³) et de l'attention uniquement entre triangles.
+
+---
+
+## 7. Références
+
+Paramétrisation (cible de prédiction) et tirage des t en flow matching / diffusion :
+
+- **Lipman et al., *Flow Matching Guide and Code*, 2024.** [arXiv:2412.06264](https://arxiv.org/abs/2412.06264).
+  Référence du flow matching ; la vitesse peut être paramétrée par une prédiction de x₁ ou de x₀, équivalentes à
+  l'optimum. Convention x₀ = bruit, x₁ = données, celle de MeshFlow.
+- **Salimans & Ho, *Progressive Distillation for Fast Sampling of Diffusion Models*, ICLR 2022.**
+  [arXiv:2202.00512](https://arxiv.org/abs/2202.00512). Introduit la v-prediction et compare les paramétrisations
+  ε, x et v, notamment aux extrémités du temps.
+- **Esser et al., *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis* (Stable Diffusion 3), 2024.**
+  [arXiv:2403.03206](https://arxiv.org/abs/2403.03206). Compare plusieurs formulations et introduit le tirage
+  logit-normal des t utilisé par MeshFlow (l'autre moitié du problème de fin de trajectoire).
+- **Li & He, *Back to Basics: Let Denoising Generative Models Denoise*, 2025.**
+  [arXiv:2511.13720](https://arxiv.org/abs/2511.13720). Soutient que prédire directement l'image propre
+  (x-prediction) marche mieux que prédire le bruit ou la vitesse avec des transformers. Le plus proche de notre
+  argument.
+- ***Prediction–Loss Alignment for Sampler-Robust Flow Matching Training*, 2026.**
+  [arXiv:2602.10420](https://arxiv.org/abs/2602.10420). Étudie la recette « prédire x, convertir en vitesse, perte sur
+  la vitesse », dont la conversion contient le facteur en 1/(1−t) : directement lié à la précaution 1 de §2.5.
+  Seul le résumé a été lu.
+
+Analyse théorique (§2) :
+
+- **Amir et al., 2023 ; Dym & Gortler, 2024** : injectivité des plongements de multi-ensembles par somme de features
+  non polynomiales (argument de P3). Références citées de mémoire, non revérifiées.
