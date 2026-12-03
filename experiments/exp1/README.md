@@ -15,6 +15,7 @@ uv run python tools/exp1_copy_diagnostics.py --parts A --seeds 3   # one-step me
 uv run python tools/exp1_copy_diagnostics.py --parts B,C,D         # Jacobians, integration, generation
 uv run python tools/exp1_copy_diagnostics.py --parts B2,C          # finite-difference Jacobians, per-slot integration
 uv run python tools/exp1_copy_diagnostics.py --parts E             # influence of neighbours (~40 min)
+uv run python tools/exp1_copy_diagnostics.py --parts C,D --shift 0.3 # C, D with the inference time shift (~5 min)
 uv run python tools/exp1_export_tables.py                          # results/dash/*.json tables
 ```
 

@@ -42,7 +42,7 @@ h_a ← h_a + m_{face(a)}                     # même message ajouté aux 3 slot
 h_a ← h_a + FFN( adaLN(LN(h_a)) )           # FFN par slot
 ```
 
-L'embedder applique un encodage de Fourier (20 octaves, fréquence max 2¹⁹π, coordonnée brute incluse) puis un MLP.
+L'embedder applique un encodage de Fourier (20 octaves, sin et cos de 2^k·x pour k = 0…19, sans facteur π (`get_embedder`, [models/utils.py](../models/utils.py)), coordonnée brute incluse) puis un MLP.
 D = 768, 12 têtes, 12 couches, N ≤ 800. Toutes les configs utilisent la prédiction de vitesse ; la prédiction de x₁
 existe dans [flow_matching.py](../flow_matching.py) mais n'est utilisée par aucune config.
 
@@ -274,7 +274,7 @@ du même triangle. Un canal qui ignore les slots donne S = 1.
 **Lecture.** S ≈ 1 : la copie n'a pas plus d'effet que les autres slots de son triangle. Mais ces normes sont 50 à
 100× plus grandes que les sensibilités mesurées par différences finies (183 contre 2,9 pour le terme propre à
 t = 0,5) : le champ de vitesse porte de petites ondulations haute fréquence, probablement dues aux features de
-Fourier jusqu'à 2¹⁹π. D'où la partie B2.
+Fourier jusqu'à 2¹⁹. D'où la partie B2.
 
 ### 3.4 B2. Jacobiens par différences finies
 
@@ -401,7 +401,102 @@ adjacent ; un triangle lointain ; tous les autres triangles ensemble (« context
 
 **Limites.** Une seule catégorie (bench) et un seul checkpoint ; une graine de bruit pour B à E ; E sur 8 maillages,
 avec des erreurs standard qui traitent les cibles comme indépendantes (donc un peu optimistes) ; les Jacobiens sont
-des sensibilités au premier ordre en des points isolés du flot.
+des sensibilités au premier ordre en des points isolés du flot. Les parties C et D sont faites sans time shift, comme
+la config bench publiée (`timestep_shift: 0`) ; voir §3.9 pour le régime avec décalage.
+
+### 3.9 Temps d'entraînement, temps d'inférence et time shift
+
+**Les t d'entraînement et d'inférence ne suivent pas la même distribution** [Code].
+
+- *Entraînement* : t ~ sigmoid(N(0, 1)), logit-normal ([flow_matching.py:111-115](../flow_matching.py#L111-L115),
+  `use_lognorm: true`). Concentré autour de 0,5, très rare près de 0 et de 1.
+- *Inférence* : grille régulière `linspace(0, 1, 50)`, 49 pas d'Euler de Δt = 1/49 ≈ 0,0204
+  ([flow_matching.py:154](../flow_matching.py#L154)).
+
+| Part des t au-dessus de | 0,5 | 0,8 | 0,9 | 0,95 |
+|---|---|---|---|---|
+| Entraînement | 50 % | 8,3 % | 1,4 % | 0,16 % |
+| Inférence (pas d'Euler) | 49 % | 18 % | 8 % | 4 % |
+
+La fin de trajectoire pèse 6 à 25 fois plus à l'inférence qu'à l'entraînement. Le dernier pas part de t = 0,980 :
+la sortie finale est l'estimation en un pas x̂₁ à t = 0,98, précisément là où A montre que le modèle ne fait pas
+mieux que « ne rien faire ». La recette vient de Stable Diffusion 3 (Esser et al. 2024), où la fin de trajectoire
+(bruit fin, invisible sur une image) est jugée peu importante. Pour un maillage, c'est là que la soudure et donc la
+topologie se décident : l'argument ne se transpose pas.
+
+**Écarts entre l'article et le code** [Papier + Code].
+
+1. L'équation 7 écrit t ~ U[0, 1] (uniforme) ; le code tire en logit-normal. L'article ne mentionne pas ce tirage.
+2. Pour l'inférence, l'article dit seulement suivre Esser et al. (Euler, 50 pas), sans discuter la grille.
+3. *Time shift.* La table 5 (§9.2) compare « w/o » et « w/ TimeShift » ; la ligne « w/ » (COV 49,93, MMD 14,85,
+   1-NNA 54,51, JSD 16,51) est identique au résultat principal **chair** de la table 6. Le résultat publié pour
+   chair utilise donc un décalage. Non établi pour bench, table et lamp (pas d'ablation). La valeur n'est pas donnée ;
+   toutes les configs ShapeNet publiées ont `timestep_shift: 0`, seule la config de pré-entraînement Objaverse a
+   0,3. Le texte est contradictoire : « time-shifting in our flow matching *inference* » puis « the model *trained*
+   with and without time shifting ». L'article ne justifie pas le décalage au-delà du gain de métriques.
+
+**Ce que fait le code** [Code, vérifié en exécution].
+
+Le décalage est t' = s·t / (1 + (s−1)·t). Avec s = 0,3 : t = 0,5 → 0,23 ; 0,8 → 0,55 ; 0,9 → 0,73 ; 0,95 → 0,85 ;
+0,98 → 0,94 (même famille que le décalage de SD3, ≈ 3,3 sur le niveau de bruit).
+
+- *Entraînement* : aucun décalage (`plan()` est appelé sans `timestep_shift`,
+  [flow_matching.py:138](../flow_matching.py#L138) ; le paramètre est dans la section `sample:` de la config).
+- *Inférence* ([inference.py:100-103](../inference.py#L100-L103)) : la grille d'Euler reste uniforme en t, seule
+  l'**étiquette de temps donnée au modèle** est décalée. On résout dx/dt = v(x, t'(t)). Vérifié en lançant
+  l'échantillonneur du repo avec un faux modèle : pas tous égaux à 1/49, somme 1,0000, et le modèle reçoit 0,876 et
+  0,935 aux deux derniers pas (solveur à 0,959 et 0,980).
+- Ce n'est pas le time shift de SD3, qui décale la grille elle-même et donne au modèle le t réel de chaque pas.
+- Conséquence attendue (calcul pour un modèle idéal) : le modèle croit qu'il reste plus de chemin qu'en réalité et
+  produit des vitesses trop faibles ; Euler n'est plus exact pour la contraction, le dernier pas ne referme qu'environ
+  32 % de l'écart restant, et il reste un résidu de l'ordre de 10 % de l'écart.
+
+**Test : parties C et D avec s = 0,3** (échantillonneur identique à `inference.py` ; mêmes graines et réglages que
+les runs sans décalage ; résultats dans [exp1/results/exp1_CD_shift0.3.json](exp1/results/exp1_CD_shift0.3.json)).
+
+D, génération libre (distance de chaque slot au slot le plus proche d'un autre triangle) :
+
+| | Distance médiane | < 0,001 | < seuil 0,0079 | < 0,02 |
+|---|---|---|---|---|
+| Sans décalage, CFG 1 | 0,00078 | 62,2 % | 96,8 % | 99,7 % |
+| Sans décalage, CFG 2 | 0,00077 | 65,1 % | 99,1 % | 99,9 % |
+| s = 0,3, CFG 1 | 0,0123 | 0,1 % | 21,1 % | 83,0 % |
+| s = 0,3, CFG 2 | 0,0122 | 0,1 % | 22,0 % | 83,7 % |
+
+C, intégration depuis un x_t₀ connu (sans décalage / avec s = 0,3) :
+
+| t₀ | Écart médian entre copies | Paires sous le seuil | Erreur médiane par sommet | Voisin sous le seuil | Plus proche voisin = vraie copie |
+|---|---|---|---|---|---|
+| 0,5 | 0,0241 / 0,0469 | 24,1 % / 0,6 % | 0,0548 / 0,0713 | 88,9 % / 29,3 % | 22,5 % / 14,8 % |
+| 0,8 | 0,0163 / 0,0262 | 29,6 % / 3,1 % | 0,0356 / 0,0380 | 84,2 % / 51,0 % | 37,0 % / 28,7 % |
+| 0,9 | 0,0123 / 0,0162 | 34,5 % / 11,8 % | 0,0245 / 0,0237 | 85,3 % / 71,8 % | 47,6 % / 42,1 % |
+| 0,95 | 0,0087 / 0,0099 | 45,2 % / 34,8 % | 0,0156 / 0,0146 | 91,2 % / 89,2 % | 58,8 % / 56,2 % |
+
+Limite propre à C : x est construit au vrai niveau de bruit t₀, mais le modèle reçoit dès le départ une étiquette
+plus petite ; ce point de départ ne correspond pas exactement à une trajectoire de l'échantillonneur officiel.
+D, qui part de bruit pur, n'a pas ce problème.
+
+**Lecture.**
+
+1. **Établi : le décalage dégrade fortement la soudure brute.** En génération, la part de slots avec un voisin sous
+   le seuil passe de 97–99 % à 21–22 %, et la distance typique (0,012) vaut 1,5 fois le seuil de fusion du papier.
+   Le résidu correspond à l'arrêt prématuré prévu pour un modèle idéal.
+2. **Hypothèse réfutée** : « le décalage aide parce qu'il évite d'interroger le modèle à t ≥ 0,94, où il est
+   mauvais ». Pour la soudure, l'effet négatif (vitesses trop faibles) domine largement. Quand on part tard
+   (t₀ = 0,9 ou 0,95), l'erreur de position est même un peu plus faible avec décalage : les sommets sont à peu près
+   au bon endroit, mais pas collés entre eux.
+3. **Hypothèse : pourquoi le papier y gagne quand même.** MMD et 1-NNA se calculent sur 2048 points tirés sur la
+   surface ; un tremblement des sommets de ~1 % de la boîte y pèse peu, la forme globale beaucoup. Le décalage
+   pourrait améliorer la forme d'ensemble (logique SD3 : plus de temps sur la structure grossière). Non mesuré ici.
+4. **Hypothèse : lien avec le débruiteur du papier.** La figure 7 dit que la sortie brute « ressemble à un vrai
+   maillage plus un petit bruit gaussien », et le papier entraîne un débruiteur pour retirer ce bruit. C'est ce que
+   produit le décalage : un résidu non refermé. Le pipeline publié s'appuierait sur le débruiteur pour nettoyer ce
+   que le décalage laisse, alors que sans décalage la sortie brute est déjà bien mieux soudée.
+5. **Pour l'Exp. 1** : les conclusions sur le modèle ne changent pas (A, B, B2, E n'utilisent pas l'échantillonneur ;
+   C et D sans décalage suivent la config publiée). Le régime du papier soude encore moins bien que celui mesuré.
+
+**Limites.** La valeur s = 0,3 est une supposition sur la config du papier ; une seule graine ; une seule catégorie.
+Reproduire : `python tools/exp1_copy_diagnostics.py --parts C,D --shift 0.3`.
 
 ---
 

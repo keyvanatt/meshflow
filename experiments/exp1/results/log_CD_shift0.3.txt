@@ -1,0 +1,15 @@
+[WARNING] FlashAttention not available — falling back to PyTorch SDPA. Install flash-attn for faster training.
+[INFO] DO NOT USE POSITIONAL ENCODING
+56 test meshes; faces: min 60 max 798
+[C cfg=1.0 shift=0.3] t0=0.50 gap med=0.0469 p90=0.0953 <merge=0.006 err med=0.0713 kappa=0.279
+    per-slot: nearest true copy med=0.0243 (<merge 0.038) | NN other-face med=0.0107 (<merge 0.293) | NN is true copy 0.148
+[C cfg=1.0 shift=0.3] t0=0.80 gap med=0.0262 p90=0.0496 <merge=0.031 err med=0.0380 kappa=0.273
+    per-slot: nearest true copy med=0.0138 (<merge 0.170) | NN other-face med=0.0078 (<merge 0.510) | NN is true copy 0.287
+[C cfg=1.0 shift=0.3] t0=0.90 gap med=0.0162 p90=0.0313 <merge=0.118 err med=0.0237 kappa=0.259
+    per-slot: nearest true copy med=0.0085 (<merge 0.448) | NN other-face med=0.0057 (<merge 0.718) | NN is true copy 0.421
+[C cfg=1.0 shift=0.3] t0=0.95 gap med=0.0099 p90=0.0195 <merge=0.348 err med=0.0146 kappa=0.248
+    per-slot: nearest true copy med=0.0052 (<merge 0.782) | NN other-face med=0.0039 (<merge 0.892) | NN is true copy 0.562
+[D] GT nn med=0.00000 <1e-3=1.000
+[D] gen cfg=1.0 shift=0.3 nn med=0.01231 <1e-3=0.001 <merge=0.211 <2e-2=0.830
+[D] gen cfg=2.0 shift=0.3 nn med=0.01221 <1e-3=0.001 <merge=0.220 <2e-2=0.837
+done in 284s

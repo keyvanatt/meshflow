@@ -315,18 +315,23 @@ def euler_grid(num_steps=50):
     return np.linspace(0.0, 1.0, num_steps)  # same as torchdiffeq grid in FlowMatching.sample
 
 
-def integrate(model, x, t_from, amp, cfg_scale, grid):
+def time_shift(t, s):
+    # same as LinearPath.compute_time_shift; inference.py feeds shift(t) to the model, solver stays on t
+    return s * t / (1 + (s - 1) * t) if s > 0 else t
+
+
+def integrate(model, x, t_from, amp, cfg_scale, grid, shift=0.0):
     g = grid[grid >= t_from - 1e-9]
     if g[0] > t_from + 1e-9:
         g = np.concatenate([[t_from], g])
     for t0, t1 in zip(g[:-1], g[1:]):
         with torch.no_grad():
-            v = velocity(model, x, float(t0), amp, cfg_scale)
+            v = velocity(model, x, float(time_shift(t0, shift)), amp, cfg_scale)
         x = x + (t1 - t0) * v
     return x
 
 
-def exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0):
+def exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0, shift=0.0):
     rows, grid = [], euler_grid(50)
     for t0 in t0s:
         gaps, errs, kap_num, kap_den = [], [], 0.0, 0.0
@@ -338,7 +343,7 @@ def exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0):
                 P, _, _ = build_pairs(vid, rng)
                 N = x1.shape[0]
                 xt = torch.from_numpy((t0 * x1 + (1 - t0) * x0).reshape(1, N, 9)).to(device)
-                out = integrate(model, xt, t0, amp, cfg_scale, grid)[0].cpu().numpy().reshape(3 * N, 3)
+                out = integrate(model, xt, t0, amp, cfg_scale, grid, shift)[0].cpu().numpy().reshape(3 * N, 3)
                 C = P['copy']
                 gaps.append(np.linalg.norm(out[C[:, 0]] - out[C[:, 1]], axis=1) / TOK_PER_UNIT)
                 e = out - x1.reshape(3 * N, 3)
@@ -360,7 +365,7 @@ def exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0):
                         near_copy.append(np.min(np.linalg.norm(out[cps] - out[s], axis=1)) / TOK_PER_UNIT)
         g, er = np.concatenate(gaps), np.concatenate(errs)
         nn_d, nn_is_copy, near_copy_a = np.array(nn_d), np.array(nn_is_copy), np.array(near_copy)
-        row = dict(t0=t0, cfg=cfg_scale, gap_med=float(np.median(g)), gap_p90=float(np.percentile(g, 90)),
+        row = dict(t0=t0, cfg=cfg_scale, shift=shift, gap_med=float(np.median(g)), gap_p90=float(np.percentile(g, 90)),
                    slot_nearest_true_copy_med=float(np.median(near_copy_a)),
                    slot_frac_nearest_true_copy_lt_merge=float((near_copy_a < PAPER_MERGE).mean()),
                    slot_nn_other_face_med=float(np.median(nn_d)),
@@ -371,7 +376,7 @@ def exp_C(model, meshes, t0s, seeds, amp, device, cfg_scale=1.0):
                    frac_gap_lt_2em2=float((g < 2e-2).mean()), vert_err_med=float(np.median(er)),
                    kappa_copy=float(kap_num / kap_den))
         rows.append(row)
-        print(f"[C cfg={cfg_scale}] t0={t0:.2f} gap med={row['gap_med']:.4f} p90={row['gap_p90']:.4f} "
+        print(f"[C cfg={cfg_scale} shift={shift}] t0={t0:.2f} gap med={row['gap_med']:.4f} p90={row['gap_p90']:.4f} "
               f"<merge={row['frac_gap_lt_paper_merge']:.3f} err med={row['vert_err_med']:.4f} "
               f"kappa={row['kappa_copy']:.3f}", flush=True)
         print(f"    per-slot: nearest true copy med={row['slot_nearest_true_copy_med']:.4f} "
@@ -529,7 +534,7 @@ def nn_other_face(pts, face):
     return out
 
 
-def exp_D(model, meshes, n_samples, amp, device, cfg_scales, seed=0):
+def exp_D(model, meshes, n_samples, amp, device, cfg_scales, seed=0, shift=0.0):
     rows, grid = [], euler_grid(50)
     gt = []
     for mesh in meshes:
@@ -548,13 +553,13 @@ def exp_D(model, meshes, n_samples, amp, device, cfg_scales, seed=0):
         for i in range(n_samples):
             N = meshes[i % len(meshes)]['F'].shape[0]
             z = torch.randn(1, N, 9, device=device)
-            out = integrate(model, z, 0.0, amp, cfg, grid)[0].cpu().numpy().reshape(3 * N, 3)
+            out = integrate(model, z, 0.0, amp, cfg, grid, shift)[0].cpu().numpy().reshape(3 * N, 3)
             nn_all.append(nn_other_face(out, np.repeat(np.arange(N), 3)) / TOK_PER_UNIT)
         nn = np.concatenate(nn_all)
-        rows.append(dict(source=f'generated_cfg{cfg}', nn_med=float(np.median(nn)), nn_p90=float(np.percentile(nn, 90)),
+        rows.append(dict(source=f'generated_cfg{cfg}', shift=shift, nn_med=float(np.median(nn)), nn_p90=float(np.percentile(nn, 90)),
                          frac_lt_1em3=float((nn < 1e-3).mean()), frac_lt_paper_merge=float((nn < PAPER_MERGE).mean()),
                          frac_lt_2em2=float((nn < 2e-2).mean())))
-        print(f"[D] gen cfg={cfg} nn med={rows[-1]['nn_med']:.5f} <1e-3={rows[-1]['frac_lt_1em3']:.3f} "
+        print(f"[D] gen cfg={cfg} shift={shift} nn med={rows[-1]['nn_med']:.5f} <1e-3={rows[-1]['frac_lt_1em3']:.3f} "
               f"<merge={rows[-1]['frac_lt_paper_merge']:.3f} <2e-2={rows[-1]['frac_lt_2em2']:.3f}", flush=True)
     return rows
 
@@ -570,6 +575,8 @@ def main():
     ap.add_argument('--jac_meshes', type=int, default=8)
     ap.add_argument('--token_budget', type=int, default=6000)
     ap.add_argument('--gen_samples', type=int, default=16)
+    ap.add_argument('--shift', type=float, default=0.0,
+                    help='inference time shift for C/D, applied as in inference.py (model gets shift(t), Euler grid unchanged)')
     ap.add_argument('--a_bf16', action='store_true', help='also run part A under bf16 autocast')
     args = ap.parse_args()
     os.chdir(ROOT)
@@ -604,11 +611,11 @@ def main():
         res['E'], res['E_records'] = exp_E(model, small[:args.jac_meshes], [0.5, 0.8, 0.95], 16, 0.1,
                                            args.token_budget * 4, device)
     if 'C' in parts:
-        res['C'] = exp_C(model, meshes, [0.5, 0.8, 0.9, 0.95], seeds[:1], True, device)
+        res['C'] = exp_C(model, meshes, [0.5, 0.8, 0.9, 0.95], seeds[:1], True, device, shift=args.shift)
     if 'D' in parts:
-        res['D'] = exp_D(model, meshes, args.gen_samples, True, device, [1.0, 2.0])
+        res['D'] = exp_D(model, meshes, args.gen_samples, True, device, [1.0, 2.0], shift=args.shift)
     res['elapsed_s'] = time.time() - t0
-    with open(os.path.join(args.out, f'exp1_{"".join(parts)}.json'), 'w') as f:
+    with open(os.path.join(args.out, f'exp1_{"".join(parts)}{f"_shift{args.shift:g}" if args.shift else ""}.json'), 'w') as f:
         json.dump(res, f, indent=1)
     print(f'done in {res["elapsed_s"]:.0f}s')
 
